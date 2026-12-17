@@ -5,7 +5,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 ![Last reviewed](https://img.shields.io/badge/last%20reviewed-October%202026-blue)
 
-Whether you are building an e-commerce site, a delivery app, a fintech product or a hobby project, this list helps you find the right local service quickly — together with community packages (Laravel, Node.js, Flutter, Python, …) that make integration easier.
+Whether you are building an e-commerce site. a delivery app, a fintech product or a hobby project, this list helps you find the right local service quickly — together with community packages (Laravel, Node.js, Flutter, Python, …) that make integration easier.
 
 ---
 
